@@ -1,0 +1,3 @@
+C:\Users\stepa\source\repos\Labaratory4\Labaratory4\x64\Debug\Labaratory4.vcxproj.AssemblyReference.cache
+C:\Users\stepa\source\repos\Labaratory4\Labaratory4\x64\Debug\Labaratory4.MyForm1.resources
+C:\Users\stepa\source\repos\Labaratory4\Labaratory4\x64\Debug\Labaratory4.vcxproj.GenerateResource.cache
